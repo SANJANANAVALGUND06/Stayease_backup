@@ -1,0 +1,105 @@
+[{
+  "_id": {
+    "$oid": "6acf4134342a67ce04c75af3"
+  },
+  "userId": {
+    "$oid": "6acb38fc49e47db2bf9fbd07"
+  },
+  "bookingId": "BK1791868475903",
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "bhavana.d",
+  "rating": 5,
+  "comment": "good nice expierence",
+  "createdAt": {
+    "$date": "2026-10-14T08:45:40.270Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-14T08:45:40.270Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6add9ec01f5ac0335fc40be6"
+  },
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "bookingId": "BK1792908925091",
+  "roomId": 2,
+  "roomName": "Standard Room",
+  "guestName": "bhooomikadashamani",
+  "rating": 4,
+  "comment": "good room nice expireance",
+  "createdAt": {
+    "$date": "2026-10-25T06:16:32.710Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-25T06:16:32.710Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda6eae252f8c377a6748a"
+  },
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "bookingId": "BK1792911032305",
+  "roomId": 3,
+  "roomName": "Executive Room",
+  "guestName": "bhooomikadashamani",
+  "rating": 5,
+  "comment": "nice room good experience",
+  "createdAt": {
+    "$date": "2026-10-25T06:51:22.304Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-25T06:51:22.304Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda75fe252f8c377a6748c"
+  },
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "bookingId": "BK1792911153104",
+  "roomId": 4,
+  "roomName": "Family Room",
+  "guestName": "bhooomikadashamani",
+  "rating": 5,
+  "comment": "best room for family",
+  "createdAt": {
+    "$date": "2026-10-25T06:53:19.968Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-25T06:53:19.968Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b239918987121f232b897b6"
+  },
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "bookingId": "BK1797494943071",
+  "roomId": 5,
+  "roomName": "Luxury Suite",
+  "guestName": "anusha",
+  "rating": 4,
+  "comment": "very good",
+  "createdAt": {
+    "$date": "2026-12-17T08:11:04.094Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:11:04.094Z"
+  },
+  "__v": 0
+}]

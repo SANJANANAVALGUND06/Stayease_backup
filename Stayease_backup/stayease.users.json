@@ -1,0 +1,424 @@
+[{
+  "_id": {
+    "$oid": "6aa694e74a5c205759b155be"
+  },
+  "name": "Bhoomika",
+  "email": "bhoomika@gmail.com",
+  "phone": "9876543210",
+  "password": "$2b$10$EILYIHaxBk.maV4Om2maC.ogmvadHUwnQ4wWTk4ZtSJmkfcfup/ja",
+  "createdAt": {
+    "$date": "2026-09-13T12:19:51.084Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-13T12:19:51.084Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa95b039e2d11bad101fc46"
+  },
+  "name": "shiva",
+  "email": "shiva@gmail.com",
+  "phone": "1234567891",
+  "password": "$2b$10$ykQThPsOcI51cOXl/oRtSeCj0nursN/Qi398oCuhfprs6okCEqOca",
+  "createdAt": {
+    "$date": "2026-09-15T14:49:39.740Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-15T14:49:39.740Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa95eff2ad71c90fd7ac3bc"
+  },
+  "name": "bhavani",
+  "email": "bhavani@gmail.com",
+  "phone": "1234567812",
+  "password": "$2b$10$9wiFWhleeMMNmG3SZklhreTODEKzeKbzgxqQa/S.8Vdza4P8dZoIS",
+  "createdAt": {
+    "$date": "2026-09-15T15:06:39.465Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-15T15:06:39.465Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aa964032ad71c90fd7ac3bd"
+  },
+  "name": "bhoomika",
+  "email": "bhoomi@gmail.com",
+  "phone": "1234567890",
+  "password": "$2b$10$c4T7TT.8LsWNhc8KgMnKGuvqE767C9bW8VpgFZEGOD/wa5hLSHN.K",
+  "createdAt": {
+    "$date": "2026-09-15T15:28:03.455Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-15T15:28:03.455Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aae3c01d7ab1f520b5d1aa8"
+  },
+  "name": "bhavna",
+  "email": "bhavna@gmail.com",
+  "phone": "1234123412",
+  "password": "$2b$10$PLfKw2jHd3bfyis3f/126uZc1CD.zQBDUmW/XjSRMaGBgM/ST2A6y",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-19T07:38:41.894Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-19T07:38:41.894Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6aae46d9d7ab1f520b5d1aa9"
+  },
+  "name": "sangmesh",
+  "email": "sangmesh@gmail.com",
+  "phone": "5656565656",
+  "password": "$2b$10$W3/jWFX9rJuKLCRwOD4jt.d4FOE/6HQzGPeVSvkn.Lkt/PmxixdYK",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-19T08:24:57.289Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-19T08:24:57.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab16368fd25f5a37ec0be56"
+  },
+  "name": "bhoomika",
+  "email": "bhoomika123@gmail.com",
+  "phone": "6758492312",
+  "password": "$2b$10$std5qtPq1Qms2RPK1QkHe.KelsSdj5aG.GhWJHX7ZmzmLADsSlnqK",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-21T17:03:36.451Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-21T17:03:36.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab169015bb6877bced2d944"
+  },
+  "name": "divya",
+  "email": "adivya123@gmail.com",
+  "phone": "1234567890",
+  "password": "$2b$10$S82K1S1VzJbl17MfRYomUOzB6tKm.wo9eJfFzFuIoaDQPkcP0SHPS",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-21T17:27:29.077Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-21T17:27:29.077Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab169645bb6877bced2d945"
+  },
+  "name": "coma",
+  "email": "coma123@gmail.com",
+  "phone": "1234567891",
+  "password": "$2b$10$PqlNX2Hifba.ZCQ3dypXUO4rZLQINhQVI092p.lKF1J2q7lKN9ob.",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-21T17:29:08.732Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-21T17:29:08.732Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab206572a5b66756ee35b41"
+  },
+  "name": "Sanjay",
+  "email": "sanjay123@gmail.com",
+  "phone": "8543234567898765432",
+  "password": "$2b$10$kc8Yikzkt6KX5jqnMazNrOvXgIJ3FgBZPa3ZypA.xCa8evZvDgZgq",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-09-22T04:38:47.071Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-22T04:38:47.071Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ac472fe6de0f3a42281595d"
+  },
+  "name": "bhoomikaa",
+  "email": "bhoomika321@gmail.com",
+  "phone": "3452677899",
+  "password": "$2b$10$rSAkzNlSAK7eVLAhHyEEnOK88oqNhiIyxZw1/O1VyADGPXjwTXOea",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-06T04:03:10.271Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-06T04:03:10.271Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ac4766b6de0f3a42281595e"
+  },
+  "name": "sanjana",
+  "email": "sanjana@gmail.com",
+  "phone": "1234567890",
+  "password": "$2b$10$tQVDyZtEDXNKWwAYOVlYMejf.0B7Zwfh.CWCNgHJc6Gwcqw2S5qLm",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-06T04:17:47.649Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-06T04:17:47.649Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb38fc49e47db2bf9fbd07"
+  },
+  "name": "bhavana.d",
+  "email": "bhavana@gmail.com",
+  "phone": "1234567854",
+  "password": "$2b$10$6FpJUNb9hjdoMwc9.7xsEuZ9URyzuBwViwnYkRtOTyuOz1P2PcuRG",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-11T07:21:32.659Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T07:21:32.659Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb603c21a5e41024cf8eee"
+  },
+  "name": "deepa",
+  "email": "deepa@gmail.com",
+  "phone": "1234567834",
+  "password": "$2b$10$ZwKnQ8AcPYXdo7V17OJzHuiTAESvzNBVSpa.Mt9kxEMGnfJ6sppPS",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-11T10:09:00.216Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T10:09:00.216Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb6191a60e924b59fb28b3"
+  },
+  "name": "Bhoomika",
+  "email": "bhoomika1@gmail.com",
+  "phone": "4545454545",
+  "password": "$2b$10$eXh4M1H556x5/2BnVPKLQernQ5zv6lFxVdAxvqATFgxXy.zasrr66",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-11T10:14:41.909Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T10:14:41.909Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb8795a23d66d936dd696f"
+  },
+  "name": "sangu",
+  "email": "sangu@gmail.com",
+  "phone": "1212121212",
+  "password": "$2b$10$xb0XkeDSMYKLJmQ.vVaJTequkTk1iLEMugyxUe11FyTg5IPofHPzy",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-11T12:56:53.498Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T12:56:53.498Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acf431b342a67ce04c75af5"
+  },
+  "name": "sanvi",
+  "email": "sanvi@gmail.com",
+  "phone": "4343434343",
+  "password": "$2b$10$1txqVX0msON0dkMsVxUa9OvZU1aHsm8kNEvXulDGksg0VRF3YFn9u",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-14T08:53:47.594Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-14T08:53:47.594Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ad9e91a0f48950a8b4072c9"
+  },
+  "name": "Keerthi",
+  "email": "keerthi@gmail.com",
+  "phone": "1234667788",
+  "password": "$2b$10$wnnLLi7QN36PAuFznneYpeR4rODXYDSX06fSqSWdFQ/KHUNxxj5zu",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-22T10:44:42.589Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-22T10:44:42.589Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adb2ba15c1bf7a5b4161738"
+  },
+  "name": "keerthi",
+  "email": "keerthi1@gmail.com",
+  "phone": "1234567788",
+  "password": "$2b$10$SMfMhulBFUaR1x2MxFyAmeOt4KRlvVR9RgYYkjqXDOeIAHVsAVPSO",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-23T09:40:49.596Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T09:40:49.596Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adb32035c1bf7a5b416173b"
+  },
+  "name": "keerti",
+  "email": "keerthi12@gmail.com",
+  "phone": "1234567788",
+  "password": "$2b$10$aDF8M2R8Nk6xFIA.OhJB9OAzwjNN/sA.rV8tn3SZ9z59S5H.JUmne",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-23T10:08:03.745Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T10:08:03.745Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adb32e45c1bf7a5b416173c"
+  },
+  "name": "bhoo123",
+  "email": "bhu1@gmail.com",
+  "phone": "1234567689",
+  "password": "$2b$10$ybrrMo3dYO0hX/NzZ0Gdg.yBdnb3/0iBm/55C1ZGJBLXhKdrzTexO",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-23T10:11:48.348Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-23T10:11:48.348Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "name": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "password": "$2b$10$yiDDISxvoq0nrV1fzIZo2eUUTlrMI9cZZkwLEIWsU8/D9/oTRNqU.",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-10-24T14:10:37.755Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-24T14:10:37.755Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "name": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "password": "$2b$10$dsGi9HWJF0iNPo8NCDOayepwrVAExyO/5EAL/aU14ueY0EcAbKIqe",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-12-17T08:08:15.414Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:08:15.414Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b24bc1a7a12aa6605d65571"
+  },
+  "name": "bhoomikad",
+  "email": "bhoomika1234@gmail.com",
+  "phone": "5454545454",
+  "password": "$2b$10$WPmXblZQwzWxZtZCgT51Z.a3fjVEqDyQWuZqQ0Rz65WdzO8Vdba1S",
+  "resetOTP": null,
+  "resetOTPExpires": null,
+  "createdAt": {
+    "$date": "2026-12-18T04:52:42.643Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-18T04:52:42.643Z"
+  },
+  "__v": 0
+}]

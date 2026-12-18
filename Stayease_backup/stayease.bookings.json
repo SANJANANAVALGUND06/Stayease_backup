@@ -1,0 +1,666 @@
+[{
+  "_id": {
+    "$oid": "6add9e7d1f5ac0335fc40be5"
+  },
+  "bookingId": "BK1792908925091",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 2,
+  "roomName": "Standard Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-24T18:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-25T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "00:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 1800,
+  "totalAmount": 1800,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:15:25.094Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:51.662Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda2d7022f2e4858061006"
+  },
+  "bookingId": "BK1792910039675",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 3,
+  "roomName": "Executive Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-25T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-27T12:30:00.000Z"
+  },
+  "bookingType": "Overnight",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 2,
+  "pricePerNight": 3500,
+  "totalAmount": 7000,
+  "status": "Cancelled",
+  "paymentMethod": "Card",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:33:59.689Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-25T06:35:38.944Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda35c022f2e4858061007"
+  },
+  "bookingId": "BK1792910172345",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 3,
+  "roomName": "Executive Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-25T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-25T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 3500,
+  "totalAmount": 3500,
+  "status": "Cancelled",
+  "paymentMethod": "Cash on Arrival",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:36:12.346Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-25T06:38:41.098Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda3a5022f2e4858061008"
+  },
+  "bookingId": "BK1792910245397",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 4,
+  "roomName": "Family Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-25T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-25T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 4200,
+  "totalAmount": 4200,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:37:25.398Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:42.653Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda6b8e252f8c377a67489"
+  },
+  "bookingId": "BK1792911032305",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 3,
+  "roomName": "Executive Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-25T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-26T12:30:00.000Z"
+  },
+  "bookingType": "Overnight",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 3500,
+  "totalAmount": 3500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:50:32.321Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:47.174Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6adda731e252f8c377a6748b"
+  },
+  "bookingId": "BK1792911153104",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 4,
+  "roomName": "Family Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-25T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-25T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 4200,
+  "totalAmount": 4200,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-25T06:52:33.105Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:59.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae02af5a007087361dfcced"
+  },
+  "bookingId": "BK1793075957823",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-28T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-28T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 2500,
+  "totalAmount": 2500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-27T04:39:17.832Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-27T04:41:27.697Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae02b24a007087361dfccee"
+  },
+  "bookingId": "BK1793076004913",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-27T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-27T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 2500,
+  "totalAmount": 2500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-27T04:40:04.914Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:36.879Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ae02b87a007087361dfccef"
+  },
+  "bookingId": "BK1793076103650",
+  "userId": {
+    "$oid": "6adcbc5d62f5d2c6dd0bfc13"
+  },
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "bhooomikadashamani",
+  "email": "bhoomika10@gmail.com",
+  "phone": "1234567865",
+  "checkIn": {
+    "$date": "2026-10-28T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-10-28T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 2500,
+  "totalAmount": 2500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-10-27T04:41:43.651Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:06:33.893Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23989f987121f232b897b5"
+  },
+  "bookingId": "BK1797494943071",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 5,
+  "roomName": "Luxury Suite",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-17T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 6000,
+  "totalAmount": 6000,
+  "status": "Cancelled",
+  "paymentMethod": "Card",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T08:09:03.073Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T08:54:47.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23993b987121f232b897b7"
+  },
+  "bookingId": "BK1797495099728",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 5,
+  "roomName": "Luxury Suite",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-18T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-18T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 6000,
+  "totalAmount": 6000,
+  "status": "Cancelled",
+  "paymentMethod": null,
+  "paymentStatus": "Pending",
+  "createdAt": {
+    "$date": "2026-12-17T08:11:39.729Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:17:35.039Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23ab77cfec0c8d3280e5ba"
+  },
+  "bookingId": "BK1797499767471",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-17T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 2500,
+  "totalAmount": 2500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:29:27.485Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:31:21.097Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23ab85cfec0c8d3280e5bb"
+  },
+  "bookingId": "BK1797499781981",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 2,
+  "roomName": "Standard Room",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-17T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 1800,
+  "totalAmount": 1800,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:29:41.982Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:31:17.864Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23ab91cfec0c8d3280e5bc"
+  },
+  "bookingId": "BK1797499793634",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 3,
+  "roomName": "Executive Room",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-19T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-19T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 3500,
+  "totalAmount": 3500,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:29:53.635Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:31:14.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23aba1cfec0c8d3280e5bd"
+  },
+  "bookingId": "BK1797499809089",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 4,
+  "roomName": "Family Room",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-17T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 4200,
+  "totalAmount": 4200,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:30:09.090Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:31:10.760Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23abaecfec0c8d3280e5be"
+  },
+  "bookingId": "BK1797499822379",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 5,
+  "roomName": "Luxury Suite",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-17T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 6000,
+  "totalAmount": 6000,
+  "status": "Cancelled",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:30:22.380Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:31:06.529Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23b093cfec0c8d3280e5bf"
+  },
+  "bookingId": "BK1797501075804",
+  "userId": {
+    "$oid": "6b23986f987121f232b897b4"
+  },
+  "roomId": 1,
+  "roomName": "Deluxe Room",
+  "guestName": "anusha",
+  "email": "anusha@gmail.com",
+  "phone": "1231231231",
+  "checkIn": {
+    "$date": "2026-12-17T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-20T12:30:00.000Z"
+  },
+  "bookingType": "Overnight",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 3,
+  "pricePerNight": 2500,
+  "totalAmount": 7500,
+  "status": "Confirmed",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-17T09:51:15.806Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T09:51:17.561Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b24c6247a12aa6605d65572"
+  },
+  "bookingId": "BK1797572132157",
+  "userId": {
+    "$oid": "6b24bc1a7a12aa6605d65571"
+  },
+  "roomId": 2,
+  "roomName": "Standard Room",
+  "guestName": "bhoomikad",
+  "email": "bhoomika1234@gmail.com",
+  "phone": "5454545454",
+  "checkIn": {
+    "$date": "2026-12-26T03:30:00.000Z"
+  },
+  "checkOut": {
+    "$date": "2026-12-26T12:30:00.000Z"
+  },
+  "bookingType": "One-Day",
+  "checkInTime": "09:00",
+  "checkOutTime": "18:00",
+  "guests": 1,
+  "nights": 1,
+  "pricePerNight": 1800,
+  "totalAmount": 1800,
+  "status": "Confirmed",
+  "paymentMethod": "UPI",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2026-12-18T05:35:32.160Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-18T05:36:03.265Z"
+  },
+  "__v": 0
+}]

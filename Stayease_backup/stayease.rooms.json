@@ -1,0 +1,133 @@
+[{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c4"
+  },
+  "roomId": 1,
+  "name": "Deluxe Room",
+  "type": "Deluxe",
+  "price": 2500,
+  "image": "",
+  "description": "Comfortable deluxe room for 2 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.137Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.137Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c5"
+  },
+  "roomId": 2,
+  "name": "Standard Room",
+  "type": "Standard",
+  "price": 1800,
+  "image": "",
+  "description": "Simple and comfortable room for 2 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.144Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.144Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c6"
+  },
+  "roomId": 3,
+  "name": "Executive Room",
+  "type": "Executive",
+  "price": 3500,
+  "image": "",
+  "description": "Executive room for 2 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.147Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.147Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c7"
+  },
+  "roomId": 4,
+  "name": "Family Room",
+  "type": "Family",
+  "price": 4200,
+  "image": "",
+  "description": "Spacious family room for 4 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.149Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.149Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c8"
+  },
+  "roomId": 5,
+  "name": "Luxury Suite",
+  "type": "Suite",
+  "price": 6000,
+  "image": "",
+  "description": "Luxury suite for 4 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.152Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.152Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5990985d8a37564622c9"
+  },
+  "roomId": 6,
+  "name": "Premium Suite",
+  "type": "Premium Suite",
+  "price": 7500,
+  "image": "",
+  "description": "Premium suite for 4 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:40:32.154Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:40:32.154Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6acb5a410c02da35442e8495"
+  },
+  "roomId": 7,
+  "name": "Presidential Suite",
+  "type": "Presidential Suite",
+  "price": 10000,
+  "image": "",
+  "description": "Spacious presidential suite for 4 guests",
+  "available": true,
+  "createdAt": {
+    "$date": "2026-10-11T09:43:29.283Z"
+  },
+  "updatedAt": {
+    "$date": "2026-10-11T09:43:29.283Z"
+  },
+  "__v": 0
+}]
